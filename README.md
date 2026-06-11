@@ -1,4 +1,4 @@
-# GPU Inference Economics — a field study from both sides of the market
+# GPU Inference Economics 
 
 What does a single NVIDIA H100 actually cost to run, and what can it actually sell? I rented one,
 served an open model on it, and measured it as a **vendor** (synthetic load) and then as a
