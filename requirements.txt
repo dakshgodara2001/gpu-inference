@@ -1,0 +1,4 @@
+openai>=1.30
+# optional — only needed to regenerate the charts and the economics model:
+matplotlib>=3.7
+openpyxl>=3.1

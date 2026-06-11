@@ -1,0 +1,6 @@
+concurrency,output_tok_s,cost_per_1m_usd,ttft_ms,tpot_ms,notes
+1,151.03,5.89,51.19,6.27,idle card - loses money
+8,1117.03,0.80,58.14,6.47,batching kicks in
+32,3071.70,0.29,143.44,7.87,climbing
+64,5405.04,0.16,164.20,10.13,peak - best cost + healthy latency
+128,2439.32,0.36,1276.40,41.65,saturation cliff - throughput falls latency 8x
